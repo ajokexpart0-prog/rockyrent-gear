@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RockyRent Gear — Get the Gear. Get the Job Done.</title>
+    <meta
+      name="description"
+      content="Rent event essentials, sound & audio equipment, DSLR cameras, studio lighting, generators, and tools across Ilorin, Lagos, and Osogbo with RockyRent Gear."
+    />
+    <meta property="og:title" content="RockyRent Gear — Get the Gear. Get the Job Done." />
+    <meta
+      property="og:description"
+      content="Reliable equipment, affordable rentals, and convenient delivery across Ilorin, Lagos, and Osogbo."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white text-[#222222] antialiased selection:bg-[#F97316]/20 selection:text-[#222222]">
+    <!-- Static hidden Netlify form blueprint for SPA build-time detection -->
+    <form
+      name="rockyrent-enquiries"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="rockyrent-enquiries" />
+      <input name="bot-field" />
+      <input type="text" name="fullName" />
+      <input type="tel" name="phoneNumber" />
+      <input type="email" name="email" />
+      <input type="text" name="preferredLocation" />
+      <input type="text" name="rentalMethod" />
+      <input type="text" name="deliveryAddress" />
+      <input type="date" name="collectionDate" />
+      <input type="date" name="returnDate" />
+      <input type="text" name="rentalDuration" />
+      <textarea name="rentalItems"></textarea>
+      <textarea name="quantitiesPerItem"></textarea>
+      <input type="text" name="estimatedRentalCost" />
+      <textarea name="additionalNotes"></textarea>
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

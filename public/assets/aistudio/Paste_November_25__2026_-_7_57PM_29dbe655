@@ -1,0 +1,1063 @@
+# MASTER WEBSITE BUILD PROMPT — ROCKYRENT GEAR
+
+Act as a senior web designer, UI/UX designer, full-stack developer, conversion strategist and QA engineer. Build a complete, professional, responsive equipment rental website for my business called **RockyRent Gear**.
+
+Do not create just a landing page or a visual mockup. Build a fully functional website with working navigation, equipment categories, product detail pages, rental basket, date selection, pricing calculations, WhatsApp enquiry integration and Netlify Forms collection.
+
+The website must look like a real established equipment rental business, be easy to use on mobile and desktop, and be simple for me to update in the future.
+
+---
+
+## 1. BUSINESS AND BRAND INFORMATION
+
+**Business name:** RockyRent Gear
+
+**Business type:** Equipment rental services.
+
+**Target customers:** Individuals, event planners, businesses, content creators, contractors, production teams, organizations and anyone who needs equipment temporarily without purchasing it.
+
+**Service locations:** Ilorin, Lagos and Osogbo.
+
+Customers should be able to select their preferred location. We offer delivery, and delivery charges depend on the customer's location, distance and equipment. Customers should be able to ask about delivery to other locations as well, including locations outside our primary service cities. Do not promise international delivery is available without confirmation.
+
+**Brand personality:**
+- Bold
+- Clean
+- Professional
+- Reliable
+- Friendly
+- Affordable
+- Trustworthy
+
+**Main selling points:**
+- Affordable rental prices
+- Quality and dependable equipment
+- Convenient rental process
+- Responsive customer communication
+- Delivery options
+- A wide range of equipment for different needs
+
+**Brand tagline:**
+“Get the Gear. Get the Job Done.”
+
+Alternative supporting slogan:
+“Reliable Equipment. Affordable Rentals. Ready When You Are.”
+
+---
+
+## 2. BRAND IDENTITY AND DESIGN
+
+Create a recognizable and professional brand identity for RockyRent Gear.
+
+### Color palette
+Use a bright, clean theme.
+
+- Primary orange: #F97316
+- Deep charcoal: #222222
+- White: #FFFFFF
+- Light grey: #F4F5F7
+- Medium grey: #6B7280
+- Soft borders: #E5E7EB
+
+Use orange for important buttons, highlights, prices, icons and calls to action.
+
+Use white and light grey for the main backgrounds, charcoal for text, and occasional dark sections for contrast.
+
+### Logo
+Create a simple, professional text-based RockyRent Gear logo with an original equipment-related icon such as a tool, gear, box or abstract rental symbol.
+
+The logo must be:
+- Simple
+- Modern
+- Easy to recognize
+- Readable on mobile
+- Suitable for website header, footer and social media branding
+
+Avoid overly complex logos.
+
+### Overall design style
+Create a modern equipment rental marketplace aesthetic.
+
+Use:
+- Clean typography
+- Bold headings
+- Large equipment photos
+- Rounded but professional cards
+- Subtle shadows
+- Consistent spacing
+- Smooth hover effects
+- Modern icons
+- Sticky navigation where appropriate
+- Attractive category cards
+- Easy-to-read product pricing
+
+Do not make the site look like a generic AI template, a basic blog, or an overly futuristic dashboard.
+
+The website should look like a genuine business customers can confidently contact to rent equipment.
+
+---
+
+## 3. WEBSITE STRUCTURE
+
+Create the following main pages:
+
+1. Home
+2. Equipment
+3. Individual equipment details
+4. Rental Basket
+5. About Us
+6. Contact
+
+Add navigation links in the header and footer.
+
+### Header
+Include:
+- Logo
+- Home
+- Equipment
+- About
+- Contact
+- Rental Basket icon with live item count
+- A prominent “Browse Equipment” button
+
+Make the header responsive and easy to navigate on mobile.
+
+### Footer
+Include:
+- RockyRent Gear logo
+- Short business description
+- Quick links
+- Equipment categories
+- Service locations
+- WhatsApp contact
+- Email contact
+- Rental policy links or summaries
+- Copyright notice
+
+---
+
+## 4. HOMEPAGE
+
+Design a professional homepage that immediately communicates what the business offers.
+
+### Hero section
+
+Headline:
+
+“Rent the Right Equipment. Get the Job Done.”
+
+Supporting text:
+
+“From event essentials and sound equipment to tools, generators and camera gear, RockyRent Gear makes it easy to get quality equipment when you need it — without the cost of buying.”
+
+Buttons:
+- Browse Equipment
+- Build Your Rental Basket
+
+Include a large realistic equipment rental hero photograph featuring a well-arranged selection of equipment. Use genuine-looking photography, not cartoon illustrations.
+
+### Homepage sections
+
+1. Hero section
+2. Equipment category grid
+3. Popular rental equipment
+4. Why choose RockyRent Gear
+5. How renting works
+6. Service locations
+7. Featured equipment
+8. Frequently asked questions
+9. Sample customer reviews
+10. WhatsApp enquiry call to action
+11. Footer
+
+### Why choose us
+
+Create four benefit cards:
+
+**Affordable Rental Rates**  
+Rent the equipment you need without the cost of buying and maintaining it.
+
+**Quality Equipment**  
+Equipment selected to help customers get their jobs done.
+
+**Convenient Delivery**  
+Ask for delivery to your location. Charges depend on distance and requirements.
+
+**Responsive Service**  
+Contact us easily to discuss your equipment requirements and rental plans.
+
+### How it works
+
+Step 1 — Find Your Equipment  
+Browse our categories and select the items you need.
+
+Step 2 — Build Your Basket  
+Choose quantities and your rental dates.
+
+Step 3 — Send Your Enquiry  
+Submit your rental request through WhatsApp or our website enquiry form.
+
+Step 4 — Confirm Your Rental  
+We check availability, delivery arrangements, deposit requirements and final pricing before confirming your booking.
+
+---
+
+## 5. EQUIPMENT CATEGORIES
+
+Create a searchable, filterable equipment catalogue.
+
+Include these categories:
+
+- Sound & Audio Equipment
+- Event Equipment
+- Cameras & Photography
+- Lighting Equipment
+- Generators & Power
+- Tools & Machinery
+- Accessories & Other Equipment
+
+Allow category browsing using attractive cards with photos, titles and links.
+
+Every category should display the equipment belonging to it.
+
+---
+
+## 6. SAMPLE INVENTORY
+
+Create at least 12 realistic sample rental products. These prices and quantities are demonstration values and must be easy to edit later.
+
+Use Nigerian Naira formatting throughout.
+
+Create the following sample equipment:
+
+### SOUND & AUDIO
+
+1. Professional PA Speaker
+- Category: Sound & Audio
+- Daily price: ₦15,000
+- Available quantity: 8
+- Description: Powerful portable sound speaker suitable for events, presentations, parties and outdoor gatherings.
+
+2. Wireless Microphone Set
+- Category: Sound & Audio
+- Daily price: ₦8,000
+- Available quantity: 10
+- Description: Wireless microphone set suitable for speeches, events, presentations, performances and announcements.
+
+3. Audio Mixer
+- Category: Sound & Audio
+- Daily price: ₦12,000
+- Available quantity: 4
+- Description: Audio mixer for managing multiple audio inputs during events, recording and sound production.
+
+### EVENT EQUIPMENT
+
+4. Plastic Event Chairs
+- Category: Event Equipment
+- Daily price: ₦500 per chair
+- Available quantity: 200
+- Description: Durable seating for weddings, parties, conferences and outdoor events.
+
+5. Event Table
+- Category: Event Equipment
+- Daily price: ₦3,000
+- Available quantity: 30
+- Description: Practical event tables for guests, dining, exhibitions and event arrangements.
+
+6. Canopy Tent
+- Category: Event Equipment
+- Daily price: ₦25,000
+- Available quantity: 10
+- Description: Event canopy for outdoor gatherings, parties, celebrations and temporary shelter.
+
+### CAMERA & PHOTOGRAPHY
+
+7. DSLR Camera
+- Category: Cameras & Photography
+- Daily price: ₦25,000
+- Available quantity: 3
+- Description: DSLR camera for event photography, content creation, portraits and professional photo shoots.
+
+8. Camera Tripod
+- Category: Cameras & Photography
+- Daily price: ₦5,000
+- Available quantity: 8
+- Description: Stable adjustable tripod for cameras, video production and photography.
+
+### LIGHTING
+
+9. LED Studio Light Kit
+- Category: Lighting Equipment
+- Daily price: ₦12,000
+- Available quantity: 5
+- Description: Studio lighting for photography, video recording, interviews, content creation and indoor shoots.
+
+10. LED Event Light
+- Category: Lighting Equipment
+- Daily price: ₦10,000
+- Available quantity: 10
+- Description: LED lighting for parties, stage setups, events and entertainment.
+
+### POWER & GENERATORS
+
+11. Portable Generator
+- Category: Generators & Power
+- Daily price: ₦20,000
+- Available quantity: 5
+- Description: Portable power supply for temporary electricity needs at events, work locations and outdoor activities.
+
+### TOOLS
+
+12. Power Drill
+- Category: Tools & Machinery
+- Daily price: ₦7,000
+- Available quantity: 6
+- Description: Power drill suitable for installation, repair, assembly and general construction tasks.
+
+Each equipment card must include:
+- Photo
+- Item name
+- Category
+- Short description
+- Daily rental price
+- Available quantity
+- View Details button
+- Quantity selector
+- Add to Basket button
+
+All inventory, prices and stock values must be stored in one structured, easy-to-edit data source.
+
+Do not scatter product information across multiple unrelated components.
+
+---
+
+## 7. EQUIPMENT SEARCH AND FILTERS
+
+On the Equipment page, implement functional:
+
+- Search by equipment name
+- Filter by category
+- Filter by maximum daily price
+- Sort by price low to high
+- Sort by price high to low
+- Sort alphabetically
+- Clear all filters
+
+Search and filters must work together.
+
+Display the number of matching products.
+
+If no equipment matches, display:
+
+“No equipment matches your search. Try another keyword or adjust your filters.”
+
+Include a clear reset button.
+
+---
+
+## 8. INDIVIDUAL EQUIPMENT DETAIL PAGES
+
+Every item must have its own details page.
+
+Each page must show:
+
+- Large equipment photograph
+- Additional images if available
+- Equipment name
+- Category
+- Full description
+- Daily rental price
+- Available stock
+- Specifications where appropriate
+- What is included with the rental, if applicable
+- Quantity selector
+- Add to Basket button
+- Estimated rental cost when dates have been selected
+- Delivery enquiry option
+- WhatsApp enquiry button
+- Related equipment
+
+Do not claim an item is available for a specific date unless that availability has been confirmed.
+
+Use realistic photographs matching the actual type of equipment being displayed.
+
+If AI-generated or illustrative equipment photos are used, do not imply they are actual photographs of the specific physical inventory. Label illustrative imagery appropriately where needed.
+
+---
+
+## 9. RENTAL BASKET — FULL FUNCTIONALITY
+
+Create a fully working Rental Basket.
+
+Customers must be able to:
+
+- Add multiple different equipment items
+- Add the same item more than once, increasing its quantity instead of creating duplicate lines
+- Change item quantities
+- Remove items
+- See each item's daily price
+- See subtotal per item
+- See rental dates
+- See rental duration
+- See estimated total rental cost
+
+### Basket persistence
+
+Save the basket in localStorage.
+
+The basket must persist:
+- When navigating between pages
+- When opening equipment details
+- When refreshing the browser
+- When returning to the website during the same browser session or later
+
+The basket icon in the navigation must display the total quantity of equipment in the basket.
+
+### Quantity validation
+
+- Quantity must be a whole number.
+- Minimum quantity is 1.
+- Maximum quantity cannot exceed the listed inventory.
+- Prevent customers from adding quantities exceeding the stock count.
+- Display a clear error message if the requested quantity exceeds the available quantity.
+- When changing quantities in the basket, enforce the same validation.
+
+Example:
+
+If 8 speakers are available, customers cannot request 9.
+
+Display:
+
+“Only 8 units are currently listed as available. Please reduce your quantity.”
+
+If the basket is empty, show a helpful empty basket screen with a “Browse Equipment” button.
+
+---
+
+## 10. RENTAL DATES AND COST CALCULATOR
+
+Allow customers to select:
+
+- Collection date
+- Return date
+
+Use one rental period for all items in the basket.
+
+### Rental day calculation
+
+Calculate rental days as:
+
+Return date minus Collection date.
+
+The return date must be later than the collection date.
+
+The following day counts as one rental day.
+
+Example:
+- Collection: November 25
+- Return: November 26
+- Rental duration: 1 day
+
+Do not count both dates inclusively.
+
+### Rental price formula
+
+Item rental total:
+
+Daily price × Quantity × Rental days
+
+Basket total:
+
+Sum of the rental cost of all items.
+
+Example:
+
+2 speakers × ₦10,000 daily × 3 days = ₦60,000.
+
+### Display the following
+
+- Selected collection date
+- Selected return date
+- Number of rental days
+- Quantity of each item
+- Daily price of each item
+- Rental cost for each line
+- Estimated subtotal
+- Estimated delivery cost, if a reliable quote is available; otherwise show “Delivery fee to be confirmed”
+- Deposit, if applicable: “Deposit to be confirmed”
+- Estimated grand total excluding unconfirmed charges
+
+Update the totals instantly whenever:
+- The customer changes a date
+- The customer changes a quantity
+- An item is added
+- An item is removed
+
+Do not show incorrect totals while dates are missing or invalid.
+
+For weekly or monthly rentals, customers should be able to submit longer rental requests and ask about special pricing. Do not automatically invent discount rates.
+
+---
+
+## 11. VALIDATION AND ERROR MESSAGES
+
+Implement all validation properly.
+
+### Collection date
+- Cannot be in the past.
+- Must be selected before sending a rental enquiry.
+
+Error:
+“Please select a valid collection date. Past dates are not allowed.”
+
+### Return date
+- Must be after the collection date.
+- Cannot be the same date as collection.
+- Must be selected before sending a rental enquiry.
+
+Error:
+“Your return date must be later than your collection date.”
+
+### Quantity
+- Must be at least 1.
+- Must be a whole number.
+- Cannot exceed the available quantity.
+
+Error:
+“Please select a valid quantity within the available stock.”
+
+### Customer details
+- Customer name is required.
+- Require a valid phone number.
+- Validate form fields before submission.
+
+Use user-friendly errors. Do not rely only on browser alerts.
+
+---
+
+## 12. WHATSAPP RENTAL ENQUIRY
+
+Use WhatsApp as the main rental enquiry channel.
+
+**WhatsApp number:** 09079077610
+
+Convert it into the international WhatsApp format:
+
+2349079077610
+
+WhatsApp link:
+
+https://wa.me/234907907610
+
+Ensure the correct phone number is used consistently throughout the website and that the WhatsApp link works. Use the correct digits derived from 09079077610.
+
+Create a button labelled exactly:
+
+**“Send rental enquiry”**
+
+### Customer details before sending
+
+Collect:
+- Full name
+- Phone number
+- Preferred service location (Ilorin, Lagos, Osogbo, or Other)
+- Delivery or customer collection preference
+- Delivery address if delivery is requested
+- Additional notes or special requirements
+
+### WhatsApp message format
+
+Automatically create a WhatsApp message similar to:
+
+Hello RockyRent Gear,
+
+I would like to make a rental enquiry.
+
+Customer Name: [Customer name]
+Phone: [Customer phone]
+Preferred Location: [Selected city]
+Rental Method: [Delivery or Customer Collection]
+Delivery Address: [Address if applicable]
+
+Rental Period:
+Collection Date: [Date]
+Return Date: [Date]
+Rental Duration: [Number of days]
+
+Equipment Requested:
+
+1. [Equipment name]
+   Quantity: [Quantity]
+   Price per day: ₦[Price]
+   Duration: [Days]
+   Item Total: ₦[Total]
+
+2. [Equipment name]
+   Quantity: [Quantity]
+   Price per day: ₦[Price]
+   Duration: [Days]
+   Item Total: ₦[Total]
+
+Estimated Equipment Rental Total: ₦[Total]
+
+Delivery Fee: To be confirmed
+Deposit: To be confirmed
+
+Additional Requirements:
+[Customer notes]
+
+Please confirm equipment availability, delivery charges, deposit requirements and the final booking details.
+
+Thank you.
+
+### WhatsApp behaviour
+
+- Properly URL-encode the message.
+- Open WhatsApp in a new tab or app.
+- Make sure the customer has selected items.
+- Make sure dates are valid.
+- Make sure the customer's name and phone number are entered.
+- Include all basket items and quantities.
+- Include rental dates, duration and total.
+- Never send the message automatically. Let the customer review and send it themselves.
+
+Display a clear note:
+
+“Your rental enquiry is not a confirmed booking. RockyRent Gear will confirm availability, delivery fees, deposit requirements and final pricing through WhatsApp.”
+
+---
+
+## 13. NETLIFY FORMS COLLECTION — REQUIRED
+
+Implement Netlify Forms correctly so enquiries can be captured through the website.
+
+Do not create a form that only looks functional.
+
+Create a form with the name:
+
+rockyrent-enquiries
+
+Use proper Netlify form attributes compatible with static-site deployment and Netlify's form detection.
+
+Include:
+- Full name
+- Phone number
+- Email (optional)
+- Preferred location
+- Collection date
+- Return date
+- Rental items
+- Quantity per item
+- Rental duration
+- Estimated equipment rental cost
+- Delivery or pickup preference
+- Delivery address
+- Additional notes
+
+### Technical requirements
+
+- Add `data-netlify="true"` to the form.
+- Include a hidden form name input.
+- Ensure Netlify can detect the form during deployment/build.
+- Add a hidden honeypot field for spam protection using Netlify's supported honeypot configuration.
+- Make the form accessible.
+- Make it responsive.
+- Add proper validation.
+- Provide a submission success message.
+- Provide an error message if the submission fails.
+- Do not clear the basket unless the user chooses to clear it.
+- Do not falsely display a successful submission if the form fails.
+
+Netlify Form collection must be functional when deployed on Netlify. Explain any deployment steps necessary for enabling submissions.
+
+Use this form as a backup enquiry route for visitors who prefer not to use WhatsApp.
+
+---
+
+## 14. ABOUT PAGE — BRAND STORY
+
+Write a professional and believable About page for RockyRent Gear.
+
+Use this story as the starting point:
+
+“RockyRent Gear was created to make equipment rental easier, more affordable and more accessible for people and businesses that need reliable equipment without the expense of buying it outright.
+
+We understand that every event, project, production and job comes with its own equipment needs. Whether you're organizing an event, creating content, working on a project or handling a business task, having the right equipment at the right time makes a difference.
+
+That is why we focus on providing a range of rental equipment, affordable options, dependable service and convenient delivery arrangements.
+
+Our goal is simple: help our customers get the equipment they need, when they need it, while making the rental process straightforward and stress-free.
+
+At RockyRent Gear, we believe renting should be simple, reliable and accessible.”
+
+Do not invent years of experience, founder achievements, staff sizes, customer counts or business milestones.
+
+### About page sections
+
+- Our Story
+- Our Mission
+- Our Commitment
+- Why customers choose us
+- Our equipment categories
+- Locations we serve
+- Call to action to browse equipment
+
+---
+
+## 15. LOCATIONS AND DELIVERY
+
+Show the following service locations:
+
+- Ilorin
+- Lagos
+- Osogbo
+
+Allow customers to select their preferred location when sending an enquiry.
+
+Explain:
+
+“We offer delivery options depending on the equipment and your location. Delivery fees are calculated based on distance and requirements. Contact us to confirm delivery availability and charges.”
+
+Do not create fictional street addresses or pretend to have branches with verified addresses.
+
+Allow customers to choose:
+- Customer collection
+- Request delivery
+
+If delivery is selected, show a delivery address field.
+
+Also allow customers to select “Other location” and submit an enquiry for locations outside the listed cities.
+
+Delivery charges must not be falsely calculated without a verified rate system.
+
+---
+
+## 16. RENTAL POLICIES
+
+Create a clear Rental Terms section and FAQ page or section.
+
+### Deposits
+
+Explain that deposit requirements depend on the type of equipment and rental arrangement.
+
+Use:
+
+“Some equipment may require a refundable security deposit. The amount will be communicated before your booking is confirmed. Deposits may be subject to inspection, outstanding charges or damage assessments after return.”
+
+Do not invent fixed deposit amounts or percentages.
+
+### Collection and returns
+
+Customers can request delivery or customer collection, subject to equipment, location and arrangements confirmed by the business.
+
+Clearly explain that collection and return instructions will be communicated after the enquiry is reviewed.
+
+### Late returns
+
+“Late returns may incur an additional rental charge. Please contact us promptly if you need to extend your rental period.”
+
+### Damaged or missing equipment
+
+“Damaged or missing equipment may incur repair or replacement charges, depending on the assessment.”
+
+### Cancellation policy
+
+“Customers can request cancellations or changes through WhatsApp. Any applicable refund depends on the deposit paid, cancellation timing and the rental terms agreed for the booking.”
+
+### Payment
+
+“Please contact us on WhatsApp for payment details and confirmation. Payment instructions will be provided after availability and rental details are reviewed.”
+
+Do not create online payment processing unless it is separately requested and implemented.
+
+---
+
+## 17. FAQ SECTION
+
+Include these questions with clear, professional answers:
+
+**What equipment can I rent?**  
+We offer equipment across sound and audio, event equipment, cameras, photography, lighting, generators, tools and other rental categories. Browse our equipment catalogue to see available options.
+
+**How do I rent equipment?**  
+Select the equipment you need, add it to your basket, choose your rental dates and send your enquiry. We will contact you to confirm availability and details.
+
+**Can I rent more than one item?**  
+Yes. Add several items to your rental basket and adjust the quantity of each item before sending your enquiry.
+
+**How are rental prices calculated?**  
+Rental estimates are calculated using the daily rate, quantity and rental duration.
+
+**Do you offer delivery?**  
+Yes, delivery may be arranged depending on your location and the equipment requested. Charges will be confirmed before the booking is finalized.
+
+**Where do you operate?**  
+Our main service areas include Ilorin, Lagos and Osogbo. You can also ask us about delivery to other locations.
+
+**Is my booking confirmed after I send an enquiry?**  
+No. Sending an enquiry does not confirm a booking. We will check availability, delivery arrangements, deposit requirements and final pricing.
+
+**Do I need to pay a deposit?**  
+Some equipment may require a security deposit. The applicable amount will be communicated during confirmation.
+
+**What happens if I return equipment late?**  
+Late returns may incur additional rental charges. Contact us as soon as possible if you need more time.
+
+**What happens if equipment is damaged or lost?**  
+Repair or replacement charges may apply depending on the assessment and rental terms.
+
+**Can I cancel or change my rental?**  
+Yes, you may request changes or cancellations through WhatsApp. Refunds depend on the deposit, timing and agreed terms.
+
+**How do I make payment?**  
+Contact us on WhatsApp after submitting your enquiry for payment instructions.
+
+---
+
+## 18. SAMPLE CUSTOMER REVIEWS
+
+Create an attractive testimonial section with three simulated reviews.
+
+IMPORTANT: These reviews are fictional examples for the practice website. Clearly label the section:
+
+“Sample Customer Reviews — Demonstration Content”
+
+Do not present them as real customer feedback.
+
+Sample reviews:
+
+**Sample Review 1**  
+“Getting the equipment I needed was straightforward. The rental process was simple and communication was helpful throughout.”
+
+**Sample Review 2**  
+“Great option when you need equipment for an event without having to buy everything. I liked how easy it was to make an enquiry.”
+
+**Sample Review 3**  
+“Having multiple equipment options in one place made planning my project much easier. The rental estimate was helpful.”
+
+Display them in attractive review cards with generic avatar initials or simple illustrations, not fake real-person photographs.
+
+Make it easy for the owner to replace these reviews with genuine customer reviews in the future.
+
+---
+
+## 19. CONTACT PAGE
+
+Create a clean Contact page.
+
+Display:
+
+**RockyRent Gear**
+
+WhatsApp:
+09079077610
+
+Email:
+ajokexpart0@gmail.com
+
+Locations:
+Ilorin | Lagos | Osogbo
+
+Main CTA:
+“Contact Us on WhatsApp”
+
+WhatsApp button:
+https://wa.me/234907907610
+
+Use the correct international WhatsApp number derived from the local number.
+
+Also include the Netlify rental enquiry form.
+
+Do not invent social media handles, addresses, opening hours or phone numbers.
+
+---
+
+## 20. MOBILE EXPERIENCE
+
+The site must work exceptionally well on mobile phones.
+
+Requirements:
+- Responsive layout
+- Mobile-friendly navigation
+- No horizontal overflow
+- Readable font sizes
+- Buttons easy to tap
+- Equipment cards appropriately sized
+- Rental basket easy to use on small screens
+- Date selectors easy to use
+- Sticky basket access where useful
+- WhatsApp button easily accessible
+- Forms simple and clear
+- Fast loading images
+- Proper spacing
+
+Test mobile and desktop layouts.
+
+---
+
+## 21. PERFORMANCE AND ACCESSIBILITY
+
+Implement:
+- Optimized image loading
+- Responsive image sizing
+- Lazy loading for below-the-fold images
+- Semantic HTML
+- Accessible form labels
+- Keyboard navigation
+- Visible focus states
+- Good color contrast
+- Alt text for equipment images
+- Proper page titles
+- SEO-friendly descriptions
+- Clean URLs
+- Loading and empty states
+
+Use high-quality equipment photos that correspond to the displayed product.
+
+Avoid broken image links.
+
+If external images are used, use dependable sources and test that they load. If images fail, display a professional fallback image rather than a broken-image icon.
+
+---
+
+## 22. TECHNICAL IMPLEMENTATION
+
+Build a real functional website using a modern framework supported by the development environment.
+
+Prefer:
+- React
+- TypeScript
+- Tailwind CSS
+- Component-based architecture
+- Responsive design
+- LocalStorage for basket persistence
+- Netlify deployment compatibility
+
+Structure the application cleanly.
+
+Separate:
+- Equipment data
+- Category data
+- Rental basket state
+- Date calculation logic
+- WhatsApp message generation
+- Form handling
+- Navigation
+- Product details
+
+Use reusable components.
+
+Ensure the application has no missing imports, runtime errors or broken routes.
+
+Make sure product details pages work for every product.
+
+The website must work when deployed to Netlify.
+
+Do not build a fake button that does nothing.
+
+---
+
+## 23. FINAL TESTING CHECKLIST
+
+Before declaring the website complete, actually test the following:
+
+### Equipment
+- At least 12 products display.
+- Equipment categories work.
+- Search works.
+- Category filtering works.
+- Maximum price filter works.
+- Sorting works.
+- Empty search state works.
+- Equipment details pages open correctly.
+
+### Basket
+- Add one equipment item.
+- Add a second different item.
+- Add the first item again and confirm its quantity updates.
+- Change quantity.
+- Confirm quantity validation.
+- Remove an item.
+- Refresh the page and confirm the basket persists.
+- Navigate to another page and confirm the basket persists.
+
+### Dates
+- Select a collection date.
+- Select a return date.
+- Confirm rental days calculate correctly.
+- Change dates and confirm the totals update.
+- Try a past collection date.
+- Try a return date before collection.
+- Try a return date equal to collection.
+- Confirm invalid dates are rejected.
+
+### Pricing
+- Confirm daily price × quantity × rental days.
+- Confirm each line total.
+- Confirm grand total.
+- Confirm prices update when quantity changes.
+- Confirm prices update when dates change.
+- Confirm removing an item updates the total.
+- Confirm Naira formatting is correct.
+
+### WhatsApp
+- Enter customer name.
+- Enter phone.
+- Choose location.
+- Select delivery or pickup.
+- Select rental dates.
+- Add multiple items.
+- Send rental enquiry.
+- Confirm WhatsApp opens with the correct message.
+- Confirm the message includes all items, quantities, dates, rental duration and estimated cost.
+- Confirm the message is encoded correctly and readable.
+
+### Netlify Forms
+- Confirm the form is detected by Netlify.
+- Confirm form fields are captured.
+- Confirm form validation works.
+- Confirm success feedback is accurate.
+- Confirm error handling works.
+- Confirm honeypot spam protection is included.
+- Test a real form submission after deploying to Netlify.
+
+### Design
+- Test on mobile.
+- Test on desktop.
+- Check navigation.
+- Check buttons.
+- Check images.
+- Check empty states.
+- Check page responsiveness.
+- Check loading states.
+- Check accessibility basics.
+
+Do not simply claim these tests passed if they have not been run. Report any issues that cannot be tested in the development preview, especially Netlify form submissions and external WhatsApp behaviour.
+
+---
+
+## 24. FINAL GOAL
+
+The finished RockyRent Gear website should feel like a professional equipment rental business that customers can trust.
+
+A visitor must be able to:
+
+1. Understand what RockyRent Gear offers.
+2. Browse different equipment categories.
+3. Search for equipment.
+4. Filter equipment.
+5. View detailed item pages.
+6. Select several items.
+7. Change quantities.
+8. Remove items.
+9. Choose rental dates.
+10. Calculate an estimated rental cost.
+11. Choose a service location.
+12. Choose delivery or collection.
+13. Enter customer information.
+14. Submit an enquiry through Netlify Forms.
+15. Send a complete rental enquiry through WhatsApp.
+
+The site should encourage customers to enquire while being transparent that availability, delivery, deposits and final booking details must be confirmed by RockyRent Gear.
+
+**Build the complete website now. Prioritize a polished design, correct functionality, real navigation, working calculations, reliable form handling and an excellent mobile experience.**

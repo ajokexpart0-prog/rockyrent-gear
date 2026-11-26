@@ -1,0 +1,6 @@
+{
+  "name": "RockyRent Gear",
+  "description": "Reliable Equipment. Affordable Rentals. Ready When You Are. Event, audio, camera, lighting, power, and tool rentals across Ilorin, Lagos, and Osogbo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
